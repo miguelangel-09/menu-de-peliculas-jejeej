@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #8b5cf6, #d8b4fe);
+  color: #fff;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow-x: hidden;
+}
+
+header {
+  padding: 40px 20px 20px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+h1 {
+  font-size: 2.2em;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+}
+
+.menu-container {
+  margin: 20px;
+}
+
+.menu-btn {
+  background-color: #a855f7;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 30px;
+  color: white;
+  font-size: 1.2em;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(255,255,255,0.3);
+  transition: 0.3s;
+}
+
+.menu-btn:hover {
+  background-color: #c084fc;
+  transform: scale(1.05);
+}
+
+.menu-options {
+  display: none;
+  margin-top: 15px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.option {
+  display: block;
+  background: #7e22ce;
+  border: none;
+  color: white;
+  margin: 10px auto;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 200px;
+}
+
+.option:hover {
+  background: #9d4edd;
+  transform: scale(1.05);
+}
+
+.peliculas-container {
+  margin: 30px auto;
+  width: 90%;
+  max-width: 600px;
+}
+
+.pelicula {
+  background: rgba(255,255,255,0.15);
+  margin: 10px 0;
+  padding: 20px;
+  border-radius: 15px;
+  animation: slideUp 0.5s ease-in-out;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.pelicula h3 {
+  margin-bottom: 10px;
+  font-size: 1.3em;
+}
+
+footer {
+  background: rgba(0,0,0,0.2);
+  padding: 15px;
+  font-size: 0.9em;
+  border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
